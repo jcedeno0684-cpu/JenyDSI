@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de Rescates Registrados - Sistema de Rescate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <img src="assets/img/logo.webp" alt="Logo del Refugio de Rescate y Adopción Animal" class="site-logo">
+            <div class="header-text">
+                <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+                <p>Registro y Trazabilidad de Casos Atendidos</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Inicio (Dashboard)</a></li>
+            <li><a href="reportar.html" class="nav-link">Reportar un Rescate</a></li>
+            <li><a href="rescates.html" class="nav-link active">Registro de Rescates</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-container">
+        <section class="page-intro">
+            <h2>Matriz General de Casos Atendidos</h2>
+            <p>A continuación se consolidan los casos registrados en el refugio con su nivel de urgencia y estado dentro de la línea de atención.</p>
+        </section>
+
+        <section aria-label="Tabla de rescates registrados">
+            <article class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Historial de Animales Registrados</h3>
+                    <a href="reportar.html" class="btn btn-secondary">+ Nuevo Rescate</a>
+                </div>
+
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <caption>Tabla de Seguimiento de Rescates — Actualizada 2026</caption>
+                            <thead>
+                                <tr>
+                                    <th>Código ID</th>
+                                    <th>Nombre / Título</th>
+                                    <th>Categoría</th>
+                                    <th>Ubicación</th>
+                                    <th>Nivel de Urgencia</th>
+                                    <th>Estado del Proceso</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="Código ID"><strong>RSC-2026-01</strong></td>
+                                    <td data-label="Nombre / Título">Apolo (Mestizo)</td>
+                                    <td data-label="Categoría">Perros</td>
+                                    <td data-label="Ubicación">Av. Universitaria km 2</td>
+                                    <td data-label="Nivel de Urgencia"><span class="badge badge-alta">Alta</span></td>
+                                    <td data-label="Estado del Proceso">En Quirófano / Tratamiento</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código ID"><strong>RSC-2026-02</strong></td>
+                                    <td data-label="Nombre / Título">Luna (Gata)</td>
+                                    <td data-label="Categoría">Gatos</td>
+                                    <td data-label="Ubicación">Sector Mercado Central</td>
+                                    <td data-label="Nivel de Urgencia"><span class="badge badge-media">Media</span></td>
+                                    <td data-label="Estado del Proceso">En Aislamiento / Vacunación</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código ID"><strong>RSC-2026-03</strong></td>
+                                    <td data-label="Nombre / Título">Búho Curiquingue</td>
+                                    <td data-label="Categoría">Fauna Silvestre</td>
+                                    <td data-label="Ubicación">Vía Chone-Portoviejo</td>
+                                    <td data-label="Nivel de Urgencia"><span class="badge badge-alta">Alta</span></td>
+                                    <td data-label="Estado del Proceso">Derivado a Ministerio de Ambiente</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Código ID"><strong>RSC-2026-04</strong></td>
+                                    <td data-label="Nombre / Título">Max (Cachorro)</td>
+                                    <td data-label="Categoría">Perros</td>
+                                    <td data-label="Ubicación">Barrio San José</td>
+                                    <td data-label="Nivel de Urgencia"><span class="badge badge-baja">Baja</span></td>
+                                    <td data-label="Estado del Proceso">Apto para Adopción Definitiva</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section aria-label="Protocolo institucional de rescate">
+            <article class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Clasificación y Fases del Protocolo de Rescate</h3>
+                </div>
+                <div class="card-body">
+                    <ol>
+                        <li><strong>Recepción del Reporte:</strong> Registro formal y validación por ciudadanos o rescatistas.</li>
+                        <li><strong>Atención Médica Inicial:</strong> Evaluación en clínica, triage de urgencia e ingreso a base de datos.</li>
+                        <li><strong>Estancia y Rehabilitación:</strong> Cuarentena, vacunación, esterilización y evaluación conductual.</li>
+                        <li><strong>Adopción Definitiva:</strong> Vinculación con una nueva familia bajo contrato y seguimiento legal.</li>
+                    </ol>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sistema de Rescate y Adopción Animal - Todos los derechos reservados.</p>
+        <p>Contacto de Emergencias: contacto@refugioanimal.org | Teléfono: (+593) 991575030</p>
+    </footer>
+
+</body>
+</html>
